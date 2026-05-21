@@ -1,0 +1,209 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  font-family: 'Crimson Text', sans-serif;
+  background-image: var(--bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+/* LOGO */
+.logo {
+  position: absolute;
+  top: 28px;
+  left: 36px;
+  font-family: 'Cedarville Cursive', cursive;
+  font-size: 3rem;
+  color: #e8eaf0;
+  letter-spacing: 1px;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.25);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  width: 100%;
+  padding-top: 60px;
+  padding-bottom: 40px;
+}
+/* BLOOM IN */
+.heading {
+  font-family: 'Crimson Text', serif;
+  font-size: 2.6rem;
+  font-weight: 400;
+  color: #ffffff;
+  letter-spacing: 2px;
+  margin-bottom: 28px;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+/* CARD */
+.card {
+  background: #FFFFFF;
+  opacity: 0.70;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 18px;
+  padding: 38px 52px 36px 52px;
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+}
+
+.field {
+  width: 100%;
+  margin-bottom: 22px;
+}
+/* Email and Password label */
+.field label {
+  display: block;
+  text-align: center;
+  font-family: 'Crimson Text', serif;
+  font-size: 25px;
+  color: #000000;
+  stroke:#ffffff;
+  margin-bottom: 6px;
+  letter-spacing: 0.3px;
+}
+
+.field input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #000000;     /*input line dash*/ 
+  background: transparent;
+  outline: none;
+  font-family: 'Crimson Text', sans-serif; /*input text*/
+  font-size: 0.95rem;
+  color: #1e2336;
+  padding: 4px 28px 4px 2px;
+  transition: border-color 0.2s;
+}
+
+
+
+.pw-wrap {
+  position: relative;
+}
+
+.pw-wrap input {
+  padding-right: 28px;
+}
+
+.eye-toggle {
+  position: absolute;
+  right: 2px;
+  bottom: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: #000000;
+  opacity: 0.7;
+  font-size: 1.3rem;
+  line-height: 1;
+  transition: opacity 0.2s;
+}
+.eye-toggle:hover { opacity: 1; }
+
+.forgot {
+  width: 100%;
+  text-align: right;
+  margin-top: -10px;
+  margin-bottom: 16px;
+}
+.forgot a {
+  font-family: 'Crimson Text', sans-serif;
+  font-size: 0.78rem;
+  color: #000000;
+  text-decoration: none;
+  letter-spacing: 0.2px;
+}
+.forgot a:hover { text-decoration: underline; }
+
+.or-row {
+  font-family: 'Crimson Text', sans-serif;
+  font-size: 15px;
+  color: #000000;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.social-row {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 24px;
+}
+
+.social-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  background: transparent;
+  transition: transform 0.18s, box-shadow 0.18s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+
+.social-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.social-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.28);
+}
+/* LOGIN BUTTON */
+.login-btn {
+  width: 100%;
+  padding: 13px 0;
+  background: #1a2744;
+  color: #dce3ef;
+  font-family: 'Crimson Text', serif;
+  font-size: 1.3rem;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.login-btn:hover {
+  background: #253566;
+  transform: translateY(-1px);
+}
+
+.login-btn:active {
+  transform: translateY(0);
+}
+
+.signup-row {
+  margin-top: 38px;
+  font-family: 'Crimson Text', serif;
+  font-size: 1.5rem;
+  color: #cdd5e8;
+  letter-spacing: 0.3px;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.25);
+}
+
+.signup-row a {
+  color: #cdd5e8;
+  font-style: italic;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.signup-row a:hover { color: #ffffff; }
